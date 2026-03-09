@@ -1,0 +1,137 @@
+/* PRISMA-P Protocol Generator — stylesheet */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+/* ── Step indicator ─────────────────────────────────────────── */
+
+.step-indicator {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 8px 0;
+}
+
+/* Base tab button */
+.step {
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  border: 2px solid transparent;
+  cursor: pointer;
+  background: #e8e8e8;
+  color: #777;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.step:hover {
+  background: #d0d0d0;
+  color: #444;
+}
+
+/* Current step */
+.step.active {
+  background: #4a90d9;
+  color: #fff;
+  font-weight: bold;
+  border-color: #357ab8;
+}
+
+.step.active:hover {
+  background: #357ab8;
+}
+
+/* Step with data filled in */
+.step.filled {
+  background: #e8f8ef;
+  color: #1a7a40;
+  border-color: #27ae60;
+  font-weight: 600;
+}
+
+.step.filled:hover {
+  background: #c8edda;
+}
+
+/* ── Well panels ─────────────────────────────────────────────── */
+
+.well {
+  border-radius: 6px;
+  border: 1px solid #dde;
+  background: #fff;
+}
+
+/* ── Buttons ─────────────────────────────────────────────────── */
+
+.btn-primary {
+  background-color: #4a90d9;
+  border-color: #357ab8;
+}
+
+.btn-success {
+  background-color: #27ae60;
+  border-color: #219a52;
+}
+
+/* ── Review question blockquote ──────────────────────────────── */
+
+/* ── Author badges ───────────────────────────────────────────── */
+
+.badge-tag {
+  display: inline-block;
+  font-size: 0.75em;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-right: 4px;
+  font-weight: 600;
+}
+
+.tag-blue   { background: #dbeafe; color: #1d4ed8; }
+.tag-green  { background: #dcfce7; color: #15803d; }
+.tag-purple { background: #ede9fe; color: #7c3aed; }
+
+/* ── Alerts ──────────────────────────────────────────────────── */
+
+.alert { border-radius: 6px; padding: 10px 14px; margin-top: 10px; }
+.alert-warning { background: #fff8e1; border: 1px solid #f9a825; color: #7a5f00; }
+.alert-danger  { background: #fce8e8; border: 1px solid #e53935; color: #8b0000; }
+.alert-info    { background: #e8f4fd; border: 1px solid #1e88e5; color: #0d47a1; }
+.alert-success { background: #e8f8ef; border: 1px solid #27ae60; color: #1a5c33; }
+
+/* ── Review question blockquote ──────────────────────────────── */
+
+blockquote {
+  border-left: 4px solid #4a90d9;
+  background: #f0f4ff;
+  padding: 12px 16px;
+  margin: 8px 0;
+  border-radius: 0 4px 4px 0;
+}
+
+/* ── Checkbox / radio full-width labels ──────────────────────── */
+
+/* When items are stacked (default Shiny layout), make labels fill
+   the full available width so text never wraps mid-label. */
+.shiny-input-container .checkbox,
+.shiny-input-container .radio {
+  display: block;
+  width: 100%;
+}
+
+.shiny-input-container .checkbox label,
+.shiny-input-container .radio label {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  white-space: normal;
+}
+
+.shiny-input-container .checkbox label input[type="checkbox"],
+.shiny-input-container .radio label input[type="radio"] {
+  flex-shrink: 0;
+  margin-top: 3px;
+  margin-right: 6px;
+}
